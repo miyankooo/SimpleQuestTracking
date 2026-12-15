@@ -4,15 +4,15 @@
 
 Track, untrack, collapse and expand all your quests in one click, right inside the Quest Log.
 
-- **Track or untrack** every quest at once
-- **Toggle** tracking per zone
-- **Collapse or expand** every section
+- Track or untrack every quest at once
+- Toggle tracking per zone
+- Collapse or expand every section
 
 ## Why use it
 
-- **One click instead of dozens.** No more ticking quests one by one.
-- **Looks like Blizzard's.** Native checkboxes and buttons beside the quest count.
-- **No extra bars.** The quest list keeps its full height.
+- One click instead of dozens. No more ticking quests one by one.
+- Looks like Blizzard's. Native checkboxes and buttons beside the quest count.
+- No extra bars. The quest list keeps its full height.
 
 ## Features
 
