@@ -4,7 +4,7 @@
 ## Author: miyanko
 ## Version: @project-version@
 ## Category: Quests
-## IconTexture: Interface\AddOns\SimpleQuestTracking\Icon
+## IconTexture: 409602
 ## SavedVariables: SimpleQuestTrackingDB
 ## X-Curse-Project-ID: 1825736
 
