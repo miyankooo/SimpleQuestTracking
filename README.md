@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/miyankooo/SimpleQuestTracking/main/.github/icon.png" width="64" height="64" alt="">
-
 # Simple Quest Tracking
 
 Track, untrack, collapse and expand all your quests in one click, right inside the Quest Log.
